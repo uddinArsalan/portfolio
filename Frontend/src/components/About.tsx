@@ -98,7 +98,7 @@ const About = () => {
 
         <div className="flex justify-end mb-14">
           <a
-            href="https://drive.google.com/file/d/1F42_AGuyVumsN9S3aWWwBsWPfmJR0mL9/view?usp=drive_link"
+            href="https://drive.google.com/file/d/1jKlJBpFzV5aTe0zmtp1p1-j2VycU4tJ-/view?usp=drive_link"
             download
             target="_blank"
             rel="noopener noreferrer"
